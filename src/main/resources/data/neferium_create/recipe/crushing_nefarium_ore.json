@@ -1,0 +1,2 @@
+{"type":"create:crushing","ingredient":"doublee:nefarium_ore","processing_time":400,
+ "results":[{"id":"doublee:neferium_ingot"},{"id":"doublee:neferium_ingot","chance":0.5},{"id":"create:experience_nugget","chance":0.75}]}
