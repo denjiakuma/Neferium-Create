@@ -1,7 +1,9 @@
 {
   "type": "create:pressing",
   "ingredient": "doublee:neferium_ingot",
-  "result": {
-    "id": "neferium_create:neferium_sheet"
-  }
+  "results": [
+    {
+      "id": "neferium_create:neferium_sheet"
+    }
+  ]
 }

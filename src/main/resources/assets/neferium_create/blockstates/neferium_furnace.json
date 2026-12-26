@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "neferium_create:block/furnace",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "neferium_create:block/furnace",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "neferium_create:block/furnace",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "neferium_create:block/furnace",
+      "y": 270
+    }
+  }
+}

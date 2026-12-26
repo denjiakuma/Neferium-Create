@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "STS",
+    "NFN",
+    "STS"
+  ],
+  "key": {
+    "S": "neferium_create:neferium_sheet",
+    "T": "minecraft:nether_star",
+    "N": "minecraft:netherite_ingot",
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "neferium_create:neferium_furnace"
+  }
+}

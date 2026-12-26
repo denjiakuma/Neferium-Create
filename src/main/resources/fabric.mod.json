@@ -1,12 +1,15 @@
 {
   "schemaVersion": 1,
   "id": "neferium_create",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "name": "Neferium Create",
   "environment": "*",
   "entrypoints": {
     "main": [
       "neferiumcreate.NeferiumCreate"
+    ],
+    "client": [
+      "neferiumcreate.FurnaceClient"
     ]
   },
   "depends": {

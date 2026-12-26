@@ -13,6 +13,7 @@ import net.minecraft.world.item.Item;
 public class NeferiumCreate implements ModInitializer {
     @Override
     public void onInitialize() {
+        NeferiumFurnace.register();
         ResourceKey<Item> key = ResourceKey.create(Registries.ITEM,
             Identifier.fromNamespaceAndPath("neferium_create", "neferium_sheet"));
         Item sheet = Registry.register(BuiltInRegistries.ITEM, key,
